@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paras — Thunder Breathing Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bolt-canvas" id="boltCanvas"></div>
+
+<nav class="nav">
+  <div class="nav-mark">雷</div>
+  <ul class="nav-links">
+    <li><a href="#about">01 Breath</a></li>
+    <li><a href="#skills">02 Forms</a></li>
+    <li><a href="#projects">03 Strikes</a></li>
+    <li><a href="#stats">04 Record</a></li>
+    <li><a href="#contact">05 Summon</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="hero">
+  <p class="hero-eyebrow">Total Concentration: <span class="always-on">Always On</span></p>
+  <h1 class="hero-title">
+    <span class="line">PARAS</span>
+    <span class="line accent">STRIKES CODE</span>
+    <span class="line">LIKE THUNDER</span>
+  </h1>
+  <p class="hero-sub">B.Tech CS student, JIIT Noida — Batch F9. 250+ LeetCode problems solved. DSA &amp; OOP in Java, DBMS with SQL &amp; PL/SQL, systems in C++, scripting in Python.</p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">See the strikes</a>
+    <a href="#contact" class="btn btn-ghost">Summon me</a>
+  </div>
+  <div class="hero-bolt" aria-hidden="true">
+    <svg viewBox="0 0 200 400" class="bolt-svg">
+      <polygon points="120,0 40,220 90,220 70,400 170,150 110,150" />
+    </svg>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" id="about">
+    <p class="section-eyebrow">01 — Breath</p>
+    <h2 class="section-title">Total Concentration Breathing</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a Computer Science student at Jaypee Institute of Information Technology,
+        currently deep in Data Structures &amp; Algorithms — 250+ problems solved on
+        LeetCode and counting. On the core CS side, I work with OOP in Java, DBMS
+        (SQL &amp; PL/SQL), C++ fundamentals, and basic Python, alongside HTML/CSS/JS
+        for frontend interfaces and cybersecurity basics.
+      </p>
+      <ul class="about-facts">
+        <li><span>Base</span>JIIT Noida, Batch F9</li>
+        <li><span>LeetCode</span>250+ Solved</li>
+        <li><span>Core CS</span>Java OOP, DBMS (SQL, PL/SQL)</li>
+        <li><span>Languages</span>Java, C++, Python, JS</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <p class="section-eyebrow">02 — Forms</p>
+    <h2 class="section-title">Breathing Forms Mastered</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <p class="skill-form">First Form</p>
+        <h3>OOP in Java &amp; DSA</h3>
+        <p>Classes, inheritance, polymorphism, interfaces, and 250+ LeetCode problems — brute force first, optimize once it's correct.</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-form">Second Form</p>
+        <h3>DBMS: SQL &amp; PL/SQL</h3>
+        <p>Joins, subqueries, normalization, constraints, cursors, triggers, and stored blocks for relational databases.</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-form">Third Form</p>
+        <h3>Basic Python</h3>
+        <p>Scripting, data structures, file handling, and clean utility logic for rapid prototyping and coursework.</p>
+      </div>
+      <div class="skill-card">
+        <p class="skill-form">Fourth Form</p>
+        <h3>C++ &amp; Web Basics</h3>
+        <p>C++ core concepts, HTML, CSS, and vanilla JavaScript — responsive layouts and interactive UIs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <p class="section-eyebrow">03 — Strikes</p>
+    <h2 class="section-title">Recorded Strikes</h2>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </section>
+
+  <section class="section" id="stats">
+    <p class="section-eyebrow">04 — Record</p>
+    <h2 class="section-title">Training Log</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <p class="stat-num" data-target="250" data-suffix="+">0</p>
+        <p class="stat-label">LeetCode solved</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-num" data-target="6">0</p>
+        <p class="stat-label">Core topics drilled</p>
+      </div>
+      <div class="stat-card">
+        <p class="stat-num" data-target="4">0</p>
+        <p class="stat-label">Languages &amp; SQL</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <p class="section-eyebrow">05 — Summon</p>
+    <h2 class="section-title">Total Concentration: Contact</h2>
+    <p class="contact-text">Open to internships, collaborations, and anyone who wants to talk DSA at 2am.</p>
+    <div class="contact-links">
+      <!-- Replace with your real email, GitHub, and LinkedIn -->
+      <a href="mailto:you@example.com" class="btn btn-primary">Email me</a>
+      <a href="https://github.com/yourusername" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/yourusername" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Breathe. Focus. Ship. — built by Paras</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
